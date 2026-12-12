@@ -1,7 +1,7 @@
 # Démonstration Git avancé (thème 4)
 
 **Réalisé par :** YANETI MONGLO Habib Joseph (groupe 2), à titre de démonstration personnelle.
-**Branche :** `feature/git-avance`, créée depuis `develop` après le travail du groupe 3.
+**Branche :** `feature/demo-git-avance-theme4`, créée depuis `develop` après le travail du groupe 3.
 
 ## 1. Le conflit
 
