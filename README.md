@@ -11,7 +11,7 @@ Le dépôt sert de support à la partie III du cours LIG524 (Git avancé, collab
 | 1 | Dépôt et fondamentaux Git/GitHub | Fait |
 | 2 | Branches et workflows de développement | Fait |
 | 3 | Gestion des conflits et historique | Fait |
-| 4 | Revues de code et suivi | En cours |
+| 4 | Revues de code et suivi | Fait |
 | 5 | Pipeline CI/CD avec GitHub Actions | À faire |
 | 6 | Contrôles qualité et sécurité | À faire |
 

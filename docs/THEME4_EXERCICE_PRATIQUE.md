@@ -24,7 +24,7 @@ Puis on efface les marqueurs `<<<<<<<`, `=======`, `>>>>>>>`, et on fait `git ad
 | `git stash` / `git stash pop` | Le titre de l'onglet a été mis de côté, puis repris |
 | `git cherry-pick` | Un seul commit de `feature/essais` a été copié (la légende du tableau). Le commit « Essai à ne pas garder » est resté dehors |
 | `git rebase -i HEAD~3` | 3 commits locaux, dont 2 « wip », sont devenus un seul |
-| `git tag -a` | Tag annoté `v0.1.0-demo` (en local) |
+| `git tag -a` | Tag annoté `v0.1.0-demo`, poussé sur le dépôt |
 
 ## 3. À retenir
 
