@@ -1,6 +1,6 @@
 # Thème 4 — Git avancé : exercice pratique
 
-**Réalisé par :** MIKE KILLIAN BELINGA (groupe 2). Exercice pratique personnel.
+**Réalisé par :** MIKE KILLIAN BELINGA (groupe 4). Exercice pratique personnel.
 **Branche :** `feature/theme4-git-avance`, créée depuis `develop` après le travail du groupe 3.
 
 ## 1. Le conflit

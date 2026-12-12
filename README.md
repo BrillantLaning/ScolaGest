@@ -4,6 +4,17 @@ ScolaGest est une application de gestion scolaire écrite avec Laravel. Pour le 
 
 Le dépôt sert de support à la partie III du cours LIG524 (Git avancé, collaboration et CI/CD).
 
+## Historique des groupes
+
+| Groupe | Thème | Statut |
+|---|---|---|
+| 1 | Dépôt et fondamentaux Git/GitHub | Fait |
+| 2 | Branches et workflows de développement | Fait |
+| 3 | Gestion des conflits et historique | Fait |
+| 4 | Revues de code et suivi | En cours |
+| 5 | Pipeline CI/CD avec GitHub Actions | À faire |
+| 6 | Contrôles qualité et sécurité | À faire |
+
 ## Prérequis
 
 - PHP 8.3 ou supérieur
@@ -49,11 +60,19 @@ La page des étudiants est couverte par `tests/Feature/StudentListTest.php`.
 - `resources/views/students/index.blade.php` : l'affichage de la liste
 - `routes/web.php` : les routes de l'application
 
-## Branches
+## Organisation des branches (groupe 2)
 
-Le dépôt fonctionne avec deux branches permanentes : `main` pour la version stable et `develop` pour l'intégration. Le travail se fait sur des branches `feature/...` ou `fix/...`, puis passe par une pull request vers `develop`.
+Le dépôt suit un **Git Flow simplifié**. Détails, comparaison des workflows et commandes : [`docs/WORKFLOW.md`](docs/WORKFLOW.md).
 
-C'est détaillé dans `docs/WORKFLOW.md`.
+| Branche | Rôle |
+|---|---|
+| `main` | Version stable (protégée) |
+| `develop` | Intégration des fonctionnalités (protégée) |
+| `feature/<nom>` | Une fonctionnalité, créée depuis `develop` |
+| `fix/<description>` | Une correction |
+| `release/<x.y.z>` | Préparation d'une version avant `main` |
+
+Pour contribuer : partir de `develop`, créer `feature/...`, puis ouvrir une Pull Request vers `develop`.
 
 ## Règles du dépôt
 
