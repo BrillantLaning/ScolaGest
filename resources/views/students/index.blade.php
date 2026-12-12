@@ -11,6 +11,7 @@
         <p>Aucun étudiant enregistré.</p>
     @else
         <table border="1" cellpadding="6">
+            <caption>Étudiants classés par nom</caption>
             <thead>
                 <tr>
                     <th>Matricule</th>
