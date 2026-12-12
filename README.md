@@ -10,8 +10,8 @@ Le dépôt sert de support à la partie III du cours LIG524 (Git avancé, collab
 |---|---|---|
 | 1 | Dépôt et fondamentaux Git/GitHub | Fait |
 | 2 | Branches et workflows de développement | Fait |
-| 3 | Gestion des conflits et historique | Fait |
-| 4 | Revues de code et suivi | Fait |
+| 3 | Collaboration GitHub : Issues, PR et revue de code | Fait |
+| 4 | Git avancé : conflits, rebase, stash, cherry-pick et tags | Fait |
 | 5 | Pipeline CI/CD avec GitHub Actions | À faire |
 | 6 | Contrôles qualité et sécurité | À faire |
 
@@ -66,13 +66,15 @@ Le dépôt suit un **Git Flow simplifié**. Détails, comparaison des workflows 
 
 | Branche | Rôle |
 |---|---|
-| `main` | Version stable (protégée) |
-| `develop` | Intégration des fonctionnalités (protégée) |
+| `main` | Version stable |
+| `develop` | Intégration des fonctionnalités |
 | `feature/<nom>` | Une fonctionnalité, créée depuis `develop` |
 | `fix/<description>` | Une correction |
 | `release/<x.y.z>` | Préparation d'une version avant `main` |
 
 Pour contribuer : partir de `develop`, créer `feature/...`, puis ouvrir une Pull Request vers `develop`.
+
+La protection de `main` et `develop` n'est pas encore active : elle doit être lancée par le propriétaire du dépôt, qui a les droits admin (`docs/protection-branches.sh`).
 
 ## Règles du dépôt
 

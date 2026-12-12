@@ -57,6 +57,6 @@ git switch feature/theme4-git-avance
 ## 6. Problèmes connus
 
 - Les tests PHP n'ont pas été relancés sur le poste de démonstration, car PHP n'y était pas installé. Le groupe 5 les exécutera dans la CI.
-- L'historique de `feature/theme4-git-avance` a été réécrit une fois pour corriger le nom de l'auteur des commits. Le force push qui en résulte reste visible dans l'onglet « Activity » du dépôt. Aucune autre branche n'a été touchée.
+- Les commits du groupe 4 avaient d'abord été créés avec le nom du compte du groupe 2 (YANETI MONGLO Habib Joseph) alors qu'ils appartiennent au groupe 4. Ils ont été réattribués à MIKE KILLIAN BELINGA, ce qui a réécrit l'historique de la branche et provoqué un force push, visible dans l'onglet « Activity ». Aucune autre branche n'a été touchée.
 - `v0.1.0-demo` est un tag de démonstration. La version officielle `v0.1.0` se posera sur `main` lorsque `develop` y sera fusionnée.
 - La branche du groupe 4 n'est pas encore fusionnée dans `develop` (Pull Request à ouvrir).
