@@ -5,7 +5,7 @@
     <title>ScolaGest — Étudiants</title>
 </head>
 <body>
-    <h1>Liste des étudiants</h1>
+    <h1>Étudiants inscrits</h1>
 
     @if ($students->isEmpty())
         <p>Aucun étudiant enregistré.</p>
