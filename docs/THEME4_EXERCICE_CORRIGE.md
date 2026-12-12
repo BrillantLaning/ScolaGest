@@ -1,7 +1,7 @@
-# Démonstration Git avancé (thème 4)
+# Thème 4 — Git avancé : exercice corrigé
 
-**Réalisé par :** YANETI MONGLO Habib Joseph (groupe 2), à titre de démonstration personnelle.
-**Branche :** `feature/demo-git-avance-theme4`, créée depuis `develop` après le travail du groupe 3.
+**Réalisé par :** YANETI MONGLO Habib Joseph (groupe 2). Exercice corrigé personnel.
+**Branche :** `feature/theme4-git-avance`, créée depuis `develop` après le travail du groupe 3.
 
 ## 1. Le conflit
 
@@ -24,7 +24,7 @@ Puis on efface les marqueurs `<<<<<<<`, `=======`, `>>>>>>>`, et on fait `git ad
 | `git stash` / `git stash pop` | Le titre de l'onglet a été mis de côté, puis repris |
 | `git cherry-pick` | Un seul commit de `feature/essais` a été copié (la légende du tableau). Le commit « Essai à ne pas garder » est resté dehors |
 | `git rebase -i HEAD~3` | 3 commits locaux, dont 2 « wip », sont devenus un seul |
-| `git tag -a` | Tag annoté `v0.1.0-demo` |
+| `git tag -a` | Tag annoté `v0.1.0-demo` (en local) |
 
 ## 3. À retenir
 
