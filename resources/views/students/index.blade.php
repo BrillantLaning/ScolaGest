@@ -5,7 +5,7 @@
     <title>ScolaGest — Étudiants</title>
 </head>
 <body>
-    <h1>Étudiants de ScolaGest</h1>
+    <h1>Étudiants inscrits à ScolaGest</h1>
 
     @if ($students->isEmpty())
         <p>Aucun étudiant enregistré.</p>
