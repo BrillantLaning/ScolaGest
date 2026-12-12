@@ -1,46 +1,60 @@
 # ScolaGest
 
-Application de gestion scolaire ou universitaire (étudiants, notes, bulletins, utilisateurs).
-Projet support de la Partie III du cours LIG524 : Git avancé, collaboration et CI/CD.
+ScolaGest est une application de gestion scolaire écrite avec Laravel. Pour le moment, elle affiche la liste des étudiants enregistrés en base avec leur date de naissance. Les notes, les bulletins et la gestion des comptes viendront plus tard.
 
-## Technologies
-- Laravel / PHP
-- Composer, PHPUnit
-- GitHub Actions (pipeline CI/CD)
+Le dépôt sert de support à la partie III du cours LIG524 (Git avancé, collaboration et CI/CD).
+
+## Prérequis
+
+- PHP 8.3 ou supérieur
+- Composer
+- Node.js et npm
 
 ## Installation
+
 ```bash
 git clone https://github.com/Skyl-Arch/ScolaGest.git
 cd ScolaGest
 composer install
 cp .env.example .env
 php artisan key:generate
+php artisan migrate
+npm install
 ```
 
-## Historique des groupes
-| Groupe | Thème | Statut |
-|---|---|---|
-| 1 | Dépôt et fondamentaux Git/GitHub | Fait |
-| 2 | Branches et workflows de développement | Fait |
-| 3 | Gestion des conflits et historique | À faire |
-| 4 | Revues de code et suivi | À faire |
-| 5 | Pipeline CI/CD avec GitHub Actions | À faire |
-| 6 | Contrôles qualité et sécurité | À faire |
+Pour lancer le projet en local :
 
-## Organisation des branches (groupe 2)
-Le dépôt suit un **Git Flow simplifié**. Détails, comparaison des workflows et commandes : [`docs/WORKFLOW.md`](docs/WORKFLOW.md).
+```bash
+php artisan serve
+npm run dev
+```
 
-| Branche | Rôle |
-|---|---|
-| `main` | Version stable (protégée) |
-| `develop` | Intégration des fonctionnalités (protégée) |
-| `feature/<nom>` | Une fonctionnalité, créée depuis `develop` |
-| `fix/<description>` | Une correction |
-| `release/<x.y.z>` | Préparation d'une version avant `main` |
+L'application est disponible sur http://localhost:8000. La liste des étudiants se trouve sur `/etudiants`.
 
-Pour contribuer : partir de `develop`, créer `feature/...`, puis ouvrir une Pull Request vers `develop`.
+## Tests
+
+Les tests utilisent PHPUnit :
+
+```bash
+php artisan test
+```
+
+La page des étudiants est couverte par `tests/Feature/StudentListTest.php`.
+
+## Organisation du code
+
+- `app/Models/Student.php` : le modèle des étudiants
+- `app/Http/Controllers/StudentController.php` : le contrôleur de la page `/etudiants`
+- `database/migrations` : les tables `students`, `users`, `cache` et `jobs`
+- `resources/views/students/index.blade.php` : l'affichage de la liste
+- `routes/web.php` : les routes de l'application
+
+## Branches
+
+Le dépôt fonctionne avec deux branches permanentes : `main` pour la version stable et `develop` pour l'intégration. Le travail se fait sur des branches `feature/...` ou `fix/...`, puis passe par une pull request vers `develop`.
+
+C'est détaillé dans `docs/WORKFLOW.md`.
 
 ## Règles du dépôt
-- Ne jamais committer de secret (mot de passe, clé API, `.env`).
-- Ne pas réécrire l'historique d'une branche partagée.
-- Passer par des Pull Requests pour la branche principale lorsque c'est possible.
+
+Ne pas mettre de mot de passe ni de clé API dans le dépôt, et ne pas réécrire l'historique d'une branche partagée.
