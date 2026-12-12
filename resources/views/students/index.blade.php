@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <title>ScolaGest — Étudiants</title>
+    <title>ScolaGest — Liste des étudiants</title>
 </head>
 <body>
     <h1>Étudiants inscrits à ScolaGest</h1>
