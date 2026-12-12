@@ -1,6 +1,6 @@
-# Thème 4 — Git avancé : exercice corrigé
+# Thème 4 — Git avancé : exercice pratique
 
-**Réalisé par :** YANETI MONGLO Habib Joseph (groupe 2). Exercice corrigé personnel.
+**Réalisé par :** YANETI MONGLO Habib Joseph (groupe 2). Exercice pratique personnel.
 **Branche :** `feature/theme4-git-avance`, créée depuis `develop` après le travail du groupe 3.
 
 ## 1. Le conflit
