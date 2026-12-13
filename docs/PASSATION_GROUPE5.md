@@ -43,17 +43,17 @@ docs/PASSATION_GROUPE5.md
 
 ## 4. Comment récupérer le travail
 
-Le travail est pour l'instant dans le fork `BrillantLaning/ScolaGest`.
+Le travail est dans le dépôt central, sur `develop`.
 
 ```bash
-git clone https://github.com/BrillantLaning/ScolaGest.git
+git clone https://github.com/Skyl-Arch/ScolaGest.git
 cd ScolaGest
-git switch feature/groupe5-ci-github-actions
+git switch develop
 git log --oneline -6
 ```
 
-- `feature/groupe5-ci-github-actions` : branche à reprendre (workflow fonctionnel, tout est vert).
-- `feature/groupe5-echec-volontaire` : branche de démonstration de l'échec. Elle sert de preuve et ne doit pas être fusionnée.
+- `.github/workflows/ci.yml` : le workflow à reprendre.
+- `feature/groupe5-echec-volontaire` : branche de démonstration de l'échec, présente uniquement sur le fork `BrillantLaning/ScolaGest`. Elle sert de preuve et ne doit pas être fusionnée.
 
 Commandes utiles :
 
@@ -68,8 +68,7 @@ PHP 8.3 est nécessaire pour exécuter le projet en local.
 
 ## 5. Ce qui reste à faire pour le groupe 6
 
-- Intégrer le workflow dans le dépôt central `Skyl-Arch/ScolaGest` (Pull Request depuis le fork).
-- Activer les vérifications obligatoires `Tests PHPUnit` et `Code style (Pint)` sur `main` et `develop`, comme prévu dans `docs/WORKFLOW.md`.
+- Demander au propriétaire du dépôt (groupe 1) d'activer les vérifications obligatoires `Tests PHPUnit` et `Code style (Pint)` sur `main` et `develop`, comme prévu dans `docs/WORKFLOW.md`.
 - Ajouter une étape de sécurité au workflow, par exemple `composer audit --locked`, et montrer qu'un contrôle bloquant arrête le pipeline.
 - Ajouter si besoin PHPStan ou PHP_CodeSniffer.
 - Gérer les secrets avec GitHub Secrets, sans rien écrire dans le YAML.
@@ -77,9 +76,7 @@ PHP 8.3 est nécessaire pour exécuter le projet en local.
 
 ## 6. Problèmes connus
 
-- La CI n'est pas encore dans le dépôt central : elle existe seulement sur le fork.
-- Ma branche part de `feature/theme4-git-avance`, qui n'était pas encore fusionnée dans `develop` d'après la fiche du groupe 4.
+- Les vérifications s'exécutent sur le dépôt central, mais elles ne sont pas encore obligatoires : rien n'empêche pour l'instant une fusion malgré un échec.
 - Le workflow se lance deux fois sur une Pull Request (un `push` et un `pull_request`). Cela n'a pas de conséquence, mais on peut limiter les déclencheurs.
 - GitHub affiche un avertissement sur Node.js 20 pour l'action `actions/checkout@v4`. Il ne bloque rien.
-- Une règle de protection est active sur la branche `feature/groupe5-ci-github-actions` du fork. Elle est à supprimer après la présentation (Settings → Branches).
-- L'échec volontaire est conservé dans l'historique de la branche `feature/groupe5-echec-volontaire`, avec son `git revert`.
+- L'échec volontaire est conservé dans l'historique de la branche `feature/groupe5-echec-volontaire` du fork, avec son `git revert`.
